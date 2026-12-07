@@ -5,7 +5,7 @@ Personal website at https://www.iiankehn.com/. Plain HTML and CSS, with no frame
 ## Pages
 
 - Home: personal introduction.
-- Projects: Acute Web, unified Slate, CORE, and CORE Dev.
+- Projects: unified Slate, CORE, and CORE Dev.
 - About: biography, Amazon role, personal interests, and social icon buttons.
 
 ## Design
@@ -20,6 +20,6 @@ Run `python3 -m http.server 8000` from the repository. GitHub Pages publishes th
 
 ## Project content — October 7, 2026
 
-Acute Web lists the published 1.1 release and native ARM64/x86_64 support. Slate replaces the historical R1/R2 listings: Notes and Forge are unified in the October 2026 release, maintained in `iiankehn/slate-android`. CORE Dev links to https://dev.iiankehn.com/.
+Slate replaces the historical R1/R2 listings: Notes and Forge are unified in the October 2026 release, maintained in `iiankehn/slate-android`. CORE Dev links to https://dev.iiankehn.com/.
 
 The dedicated Videos page has been removed. TikTok and YouTube are available through the social buttons on About.
