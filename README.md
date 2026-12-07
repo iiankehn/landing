@@ -5,7 +5,7 @@ Personal website at https://www.iiankehn.com/. Plain HTML and CSS, with no frame
 ## Pages
 
 - Home: personal introduction.
-- Projects: unified Slate, CORE, and CORE Dev.
+- Projects: Slate Forge Web and CORE.
 - About: biography, Amazon role, personal interests, and social icon buttons.
 
 ## Design
@@ -18,8 +18,8 @@ The site is dark-only, regardless of the device preference. There are no appeara
 
 Run `python3 -m http.server 8000` from the repository. GitHub Pages publishes the root of `main`. Preserve `CNAME`.
 
-## Project content — October 7, 2026
+## Project content — December 7, 2026
 
-Slate replaces the historical R1/R2 listings: Notes and Forge are unified in the October 2026 release, maintained in `iiankehn/slate-android`. CORE Dev links to https://dev.iiankehn.com/.
+Slate Forge is the current local-first web application, maintained in `iiankehn/slate-forge-web` and available at https://slate-web.iiankehn.com/. Its card uses the current web app symbol and describes browser-based writing, document design, PDF tools, and device storage. The project listing contains Slate Forge and CORE.
 
 The dedicated Videos page has been removed. TikTok and YouTube are available through the social buttons on About.
