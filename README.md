@@ -1,25 +1,28 @@
 # Iian Kehn
 
-Personal website at https://www.iiankehn.com/. Plain HTML and CSS, with no framework, package installation, or build step.
+This repository contains [Iian's personal website](https://www.iiankehn.com/). It introduces the person behind CORE and makes it easy to find the projects he is actively working on.
 
 ## Pages
 
-- Home: personal introduction.
-- Projects: Slate Forge Web and CORE.
-- About: biography, Amazon role, personal interests, and social icon buttons.
+- Home (`index.html`): a short introduction.
+- Projects (`projects.html`): Slate Forge Web, a local-first writing and document app, and CORE, an independent technology publication.
+- About (`about.html`): more about Iian and his Threads profile.
 
-## Design
+The site uses a modern interpretation of Metro: expressive typography, flat project tiles, black surfaces and a warm amber accent. It is intentionally dark-only and works across screen sizes.
 
-A modern interpretation of Metro: expressive typography, flat square project tiles, open layouts, and a text-based navigation with an accent underline. Black surfaces and warm amber accents are used throughout. Small circular portraits and social icon buttons are retained.
+## Development
 
-The site is dark-only, regardless of the device preference. There are no appearance controls or stored theme settings. Responsive layouts, visible keyboard focus, and reduced motion support are included.
+There is no framework, package installation, database or build step. Shared styles live in `assets/site.css`.
 
-## Preview and publish
+```sh
+python3 -m http.server 8000
+```
 
-Run `python3 -m http.server 8000` from the repository. GitHub Pages publishes the root of `main`. Preserve `CNAME`.
+Preview at http://localhost:8000. Check the navigation and project links before publishing. GitHub Pages serves the repository root from `main`; preserve `CNAME` and the existing public URLs.
 
-## Project content — December 7, 2026
+## Current projects
 
-Slate Forge is the current local-first web application, maintained in `iiankehn/slate-forge-web` and available at https://slate-web.iiankehn.com/. Its card uses the current web app symbol and describes browser-based writing, document design, PDF tools, and device storage. The project listing contains Slate Forge and CORE.
+- [Slate Forge Web](https://slate-web.iiankehn.com/) ([source](https://github.com/iiankehn/slate-forge-web))
+- [CORE](https://core.iiankehn.com/) ([source](https://github.com/iiankehn/coredotcom))
 
-The dedicated Videos page has been removed. TikTok and YouTube are available through the social buttons on About.
+For project-specific decisions and release status, use each project's own repository.
